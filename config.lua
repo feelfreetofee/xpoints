@@ -14,11 +14,11 @@ Config = {
 		},
 		colour = {
 			r = 255,
-			g = 255,
-			b = 255,
-			a = 255
+			g = 0,
+			b = 0,
+			a = 0
 		},
-		anim = false,
+		anim = true,
 		face = false,
 		dict = false,
 		txd = false
